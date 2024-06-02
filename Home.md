@@ -5,16 +5,11 @@ components.
 
 -   [Release 3.2.0 New and Noteworthy](Release-3.2.0-New-and-Noteworthy "wikilink")
 -   [Release 3.1.1 New and Noteworthy](Release-3.1.1-New-and-Noteworthy "wikilink")
--   [Release 3.1.0 New and
-    Noteworthy](Nebula/Releases/3.1.0/NaN "wikilink")
--   [Release 3.0.0 New and
-    Noteworthy](Nebula/Releases/3.0.0/NaN "wikilink")
--   [Release 2.7.2 New and
-    Noteworthy](Nebula/Releases/2.7.2/NaN "wikilink")
--   [Release 2.7.1 New and
-    Noteworthy](Nebula/Releases/2.7.1/NaN "wikilink")
--   [Release 2.7.0 New and
-    Noteworthy](Nebula/Releases/2.7.0/NaN "wikilink")
+-   [Release 3.1.0 New and Noteworthy](Release-3.1.0-New-and-Noteworthy "wikilink")
+-   [Release 3.0.0 New and Noteworthy](Release-3.0.0-New-and-Noteworthy "wikilink")
+-   [Release 2.7.2 New and Noteworthy](Release-2.7.2-New-and-Noteworthy "wikilink")
+-   [Release 2.7.1 New and Noteworthy](Release-2.7.1-New-and-Noteworthy "wikilink")
+-   [Release 2.7.0 New and Noteworthy](Release-2.7.0-New-and-Noteworthy "wikilink")
 -   [Release 2.6.0 New and
     Noteworthy](Nebula/Releases/2.6.0/NaN "wikilink")
 -   [Release 2.5.0 New and
