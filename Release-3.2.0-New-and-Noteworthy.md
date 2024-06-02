@@ -1,11 +1,13 @@
-# Release 3.1.1 New and Noteworthy {#release_3.1.1_new_and_noteworthy}
+This page is an example
+
+# Release 3.1.1 New and Noteworthy 
 
 This is Nebula release 3.1.1. You can find the URL on the [downloads
 page](https://www.eclipse.org/nebula/downloads.php).
 
 This release fixes 8 bugs and add a new functionnality.
 
-# Bugs Fixed in this Release {#bugs_fixed_in_this_release}
+# Bugs Fixed in this Release 
 
 See [Bugs Fixed in Nebula
 3.1.1](https://github.com/eclipse/nebula/milestone/11?closed=1)
