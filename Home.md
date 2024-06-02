@@ -3,10 +3,8 @@ components.
 
 # Release Notes
 
--   [Release 3.2.0 New and
-    Noteworthy](Nebula/Releases/3.2.0/NaN "wikilink")
--   [Release 3.1.1 New and
-    Noteworthy](Nebula/Releases/3.1.1/NaN "wikilink")
+-   [Release 3.2.0 New and Noteworthy](Release-3.2.0-New-and-Noteworthy "wikilink")
+-   [Release 3.1.1 New and Noteworthy](Release-3.1.1-New-and-Noteworthy "wikilink")
 -   [Release 3.1.0 New and
     Noteworthy](Nebula/Releases/3.1.0/NaN "wikilink")
 -   [Release 3.0.0 New and
