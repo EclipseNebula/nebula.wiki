@@ -36,7 +36,7 @@ components.
 
 # Widgets
 
--   [BadgedLabel ](Nebula_Badged_Label "wikilink")
+-   [BadgedLabel ](Badged Label "wikilink")
 -   [Breadcrumb ](Breadcrumb "wikilink")
 -   [Calculator ](Calculator "wikilink")
 -   [Carousel ](Carousel "wikilink")
