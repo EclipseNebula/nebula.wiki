@@ -1,7 +1,7 @@
 The Nebula project is a source for custom SWT widgets and other UI
 components.
 
--   [Release Notes ](Release Notes)
+-   [[Release Notes]]
 
 # Developer resources
 
