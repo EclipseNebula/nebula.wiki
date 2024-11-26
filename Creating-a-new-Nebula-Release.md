@@ -13,6 +13,8 @@ A minor release is a new release without an API break. The Minor Release version
 #### Announce your plans on the mailing list
 Announce your plan on the mailing list and describe that a new release is imminent. The project lead will be involved in some of the steps. The date of the release will be no later than 7 days after the announcement. 
 
+[Message Template](mailto:nebula-dev@eclipse.org?subject=New%20Minor%20Release%202.X.0&body=Hi%20all%2C%0D%0A%0D%0AI%20want%20to%20create%20a%20new%20release%20version%202.X.0.%20The%20plan%20is%20to%20release%20no%20later%20than%207%20days%20after%20the%20date%20of%20this%20mail.%0D%0A%0D%0ABest%20regards%2C%0D%0A%0D%0AContri%20Butor%0D%0A%0D%0A%0D%0Ahttps%3A%2F%2Fgithub.com%2Feclipse%2Fnebula%2Ftree%2FV2.8.0)
+
 #### Create a project in the project administration
 The project lead defines the service release here https://projects.eclipse.org/projects/technology.nebula.
 
