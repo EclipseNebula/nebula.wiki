@@ -4,7 +4,7 @@ This page describes how to create a new release.
 
 Nebula uses the major.minor.service version semantics.
 
-## New Minor Release Checklist|./Project Lead Resources/New Minor Release Checklist
+## New Minor Release Checklist
 
 A minor release is a new release without an API break. The Minor Release versioning updates the second number, e.g., 2.7.0 -> 2.8.0.
 
