@@ -15,12 +15,12 @@ components.
 
 # Widgets
 
--   [BadgedLabel ](Badged Label "wikilink")
--   [Breadcrumb ](Breadcrumb "wikilink")
--   [Calculator ](Calculator "wikilink")
--   [Carousel ](Carousel "wikilink")
--   [Checkbox Group ](CheckboxGroup "wikilink")
--   [Chips ](Chips "wikilink")
+-   [BadgedLabel](Badged Label "wikilink")
+-   [Breadcrumb](Breadcrumb "wikilink")
+-   [Calculator](Calculator "wikilink")
+-   [Carousel](Carousel "wikilink")
+-   [Checkbox Group](CheckboxGroup "wikilink")
+-   [Chips](Chips "wikilink")
 -   [Column Browser ](ColumnBrowser "wikilink")
 -   [Nebula CTreeCombo](CTreeCombo "wikilink")
 -   [Dialog ](Dialog "wikilink")
