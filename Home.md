@@ -55,7 +55,7 @@ components.
 -   [Tiles](Nebula_Tiles "wikilink")
 -   [Timeline](Nebula_Timeline "wikilink")
 -   [TipOfTheDay](Nebula_TipOfTheDay "wikilink")
--   [TitledSeparator](Nebula_TitledSeparator "wikilink")
+-   [TitledSeparator](TitledSeparator "wikilink")
 
 # e4 CSS Theming 
 
