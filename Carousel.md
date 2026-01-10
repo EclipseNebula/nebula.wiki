@@ -1,5 +1,6 @@
 # Introduction
-![Uploading image.png…]()
+
+<img width="622" height="621" alt="image" src="https://github.com/user-attachments/assets/3721ab09-c5c1-4562-b02a-72c01ac233f1" />
 
 A widget that displays a set of images. Users can navigate through the images. When one selects an image or go to the previous/next image, a smooth transition is applied.
 
