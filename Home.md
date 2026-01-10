@@ -15,7 +15,7 @@ components.
 
 # Widgets
 
--   [Breadcrumb](Breadcrumb "wikilink")
+-   [BadgedLabel](BadgedLabel "wikilink")
 -   [Calculator](Calculator "wikilink")
 -   [Carousel](Carousel "wikilink")
 -   [Checkbox Group](CheckboxGroup "wikilink")
