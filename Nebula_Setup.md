@@ -9,7 +9,7 @@ To provide patches to Nebula, you must:
 
 ## Set Up Your IDE
 
-See instruction in our [README.MD](https://github.com/EclipseNebula/nebula#)
+See instruction in our [README.MD](https://github.com/EclipseNebula/nebula?tab=readme-ov-file)
 
 ## Find the Nebula Examples View
 
