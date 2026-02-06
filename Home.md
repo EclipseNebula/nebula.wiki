@@ -8,10 +8,10 @@ components.
 
 -   [Project set and instructions](Nebula_Setup "wikilink")
 -   [How to start your
-    contribution.](Nebula/New_Contributions "wikilink")
+    contribution.](Nebula_New_Contributions "wikilink")
 -   [Overview of Nebula builds with Maven Tycho, on Jenkins or
     locally](Nebula_Builds "wikilink")
--   [Nebula Source Revision Management](Nebula/SRM "wikilink")
+-   [Nebula Source Revision Management](Nebula_SRM "wikilink")
 
 # Widgets
 
