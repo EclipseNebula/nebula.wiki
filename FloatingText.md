@@ -35,4 +35,4 @@ txt11.getLabel().setForeground(txt11.getDisplay().getSystemColor(SWT.COLOR\_GRAY
 
 ## Examples
 
-We have snippets with more examples in the [FloatingText Snippet Directory](https://github.com/eclipsenebula/tree/master/widgets/floatingtext/org.eclipse.nebula.widgets.floatingtext.snippets/src/org/eclipse/nebula/widgets/floatingtext/snippets)
+We have snippets with more examples in the [FloatingText Snippet Directory](https://github.com/EclipseNebula/nebula/tree/master/widgets/floatingtext/org.eclipse.nebula.widgets.floatingtext.snippets)
