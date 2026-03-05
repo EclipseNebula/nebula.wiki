@@ -72,7 +72,9 @@ where **title** is the title of the dialog box, and **text** is the text to disp
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/26b8d5fa-34cc-46f5-8c43-acea4fe6cf9c" />
 
+```java
  Dialog.inform("You've won!", "The game is over with the 15:3 score");
+```
 
 ### Display a confirmation
 
@@ -87,13 +89,13 @@ where **title** is the title of the dialog box, and **text** is the text to disp
 
 **Example:**
 
-```
+```java
 final boolean confirm = Dialog.isConfirmed("Are you sure you want to quit?", "Please do not quit yet!"); 
 ```
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/f6b31da5-1cc6-4449-aa6d-577f311b04da" />
 
-```
+```java
 final boolean choice = Dialog.isConfirmed("Are you sure you want to quit?", "Please do not quit yet!", 10);
 ```
 
@@ -114,7 +116,7 @@ where **title** is the title of the dialog box, **text** is the text to display,
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/d77f71cb-4f25-491a-a4d7-c64235c4e1c3" />
 
-```
+```java
 final int choice = Dialog.radioChoice("You've got selection to make", "Go ahead", 1, "Yes", "No", "May be");
 System.out.println("Choice is..." + choice);
 ```
@@ -136,7 +138,7 @@ If no shell is specified, the dialog box will be an on-top window.
 
 <img width="355" height="268" alt="image" src="https://github.com/user-attachments/assets/cd73972b-a880-4819-8425-8aea88740e87" />
 
-```
+```java
 final int choice = Dialog.choice("What do you want to do with your game in\\nprogress?", "", 1, 
  new ChoiceItem("Exit and save my game", "Save your game in progress, then exit. " + "This will\\noverwrite any previously saved games."),
  new ChoiceItem("Exit and don't save", "Exit without saving your game. " + "This is counted\\nas a loss in your statistics."), 
@@ -159,7 +161,7 @@ where **exception** is the exception to display.
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/67dae97b-8b1f-4cdf-ac15-0abe32ab53f8" />
 
-```
+```java
 try {
 	new BigDecimal("seven");
 } catch (final Throwable ex) {
@@ -180,7 +182,7 @@ where **title** is the title of the dialog box, **text** is the text to display 
 
 <img width="300" height="161" alt="image" src="https://github.com/user-attachments/assets/ecdf3b71-d28f-4b4e-aace-60b70038eb6a" />
 
-```
+```java
 final String input = Dialog.ask("Enter you name", "or any other text if you prefer", "Laurent CARON");
 System.out.println("Choice is..." + input);
 ```
@@ -230,7 +232,7 @@ Once the message area and the footer area are built, use the method `show()` to 
 
 <img width="400" height="150" alt="image" src="https://github.com/user-attachments/assets/63b291e0-0861-4768-a9c0-d5bd4542de8c" />
 
-```
+```java
 final Dialog dialog = new Dialog();
 dialog.setTitle("Copying...");
 dialog.setMinimumWidth(400);
@@ -244,7 +246,7 @@ addProgressBar(0, 100, 0);
 
 <img width="400" height="221" alt="image" src="https://github.com/user-attachments/assets/d66df72d-8cfc-46b5-86e0-439ddd6c14ce" />
 
-```
+```java
 final Dialog dialog = new Dialog();
 dialog.setTitle("Security Warning");
 dialog.setMinimumWidth(400);
@@ -263,7 +265,7 @@ dialog.show();
 
 <img width="548" height="184" alt="image" src="https://github.com/user-attachments/assets/86755440-d50a-4950-8b0c-0b46da324744" />
 
-```
+```java
 final Dialog dialog = new Dialog();
 dialog.setTitle("Application Error");
 dialog.getMessageArea().setTitle("CRASH AND BURN !").//
