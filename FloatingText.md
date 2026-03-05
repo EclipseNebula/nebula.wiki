@@ -2,7 +2,7 @@
 
 ## Introduction
 
-<img width="620" height="718" alt="image" src="https://github.com/user-attachments/assets/6f475472-86ba-409d-8996-bb86c2b53c0e" />
+![alt](url.gif)
 
 A floating text widget that combines a label an a text in a composite and floats the label above the text.
 
