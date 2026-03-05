@@ -1,6 +1,6 @@
 # Introduction
 
-[![Fontawesomesnippet.png](/images/c/cb/Fontawesomesnippet.png)](/File:Fontawesomesnippet.png)
+<img width="639" height="207" alt="image" src="https://github.com/user-attachments/assets/fe5e67a2-c16f-4db6-a22f-d6db5ac5b3a5" />
 
   
 An utility class that allows developers to use the **Font Awesome** with some SWT Widgets.
