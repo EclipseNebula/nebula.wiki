@@ -1,13 +1,3 @@
-
-
-                
-                <h1 id="firstHeading" class="firstHeading page-header">
-                  <span dir="auto">Nebula Dialog</span>
-                </h1>
-                <div id="main-page-content">
-                                    
-                  
-                  <div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><p><a href="/Nebula" title="Nebula">&lt; Back to Nebula Main Page</a>
 </p>
 <h2><span class="mw-headline" id="Introduction">Introduction</span></h2>
 <p><a href="/File:Dialog1.png" class="image"><img alt="Dialog1.png" src="/images/8/86/Dialog1.png" width="602" height="338"></a>
