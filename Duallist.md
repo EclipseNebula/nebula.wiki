@@ -1,6 +1,6 @@
 ## Introduction
 
-[![Duallist.jpg](/images/3/36/Duallist.jpg)](/File:Duallist.jpg)
+<img width="541" height="588" alt="image" src="https://github.com/user-attachments/assets/1d1748fe-26dc-4949-90a8-f4fc088696eb" />
 
 This widget allows the user to select one or many elements, and order them.
 
