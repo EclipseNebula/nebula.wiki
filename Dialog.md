@@ -1,10 +1,10 @@
 ## Introduction
 
-[![Dialog1.png](/images/8/86/Dialog1.png)](/File:Dialog1.png)
+<img width="602" height="338" alt="image" src="https://github.com/user-attachments/assets/bbad304a-038b-47aa-a6d0-db6a4dfdb092" />
 
-[![Dialog2.png](/images/6/62/Dialog2.png)](/File:Dialog2.png)
+<img width="400" height="221" alt="image" src="https://github.com/user-attachments/assets/d588efb9-cec1-4768-abe2-2888a45b47a7" />
 
-[![Dialog3.png](/images/6/62/Dialog3.png)](/File:Dialog3.png)
+<img width="355" height="268" alt="image" src="https://github.com/user-attachments/assets/60909335-59cf-4b6d-8b79-6146477dece9" />
 
 Aims to create a trivial Task Dialog API for SWT as described at [https://msdn.microsoft.com/en-us/library/dn742499.aspx](https://msdn.microsoft.com/en-us/library/dn742499.aspx).
 
@@ -51,7 +51,7 @@ where **title** is the title of the dialog box, and **errorMessage** the error m
 
 **Example:**
 
-[![Dialog4.png](/images/9/95/Dialog4.png)](/File:Dialog4.png)
+<img width="548" height="150" alt="image" src="https://github.com/user-attachments/assets/8bc92455-e0c4-48a0-9fa9-2327141143a6" />
 
 Dialog.error("CRASH AND BURN !", "The application has performed an illegal action. This action has been logged and reported.");
 
@@ -66,7 +66,7 @@ where **title** is the title of the dialog box, and **text** is the text to disp
 
 **Example:**
 
-[![Dialog5.png](/images/8/82/Dialog5.png)](/File:Dialog5.png)
+<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/26b8d5fa-34cc-46f5-8c43-acea4fe6cf9c" />
 
  Dialog.inform("You've won!", "The game is over with the 15:3 score");
 
@@ -83,9 +83,9 @@ where **title** is the title of the dialog box, and **text** is the text to disp
 
 **Example:**
 
-[![Dialog6.png](/images/f/f0/Dialog6.png)](/File:Dialog6.png)
+<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/f6b31da5-1cc6-4449-aa6d-577f311b04da" />
 
-[![Dialog7.png](/images/0/0f/Dialog7.png)](/File:Dialog7.png)
+<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/3372727a-4c2d-44b5-92d2-03e7e054ff05" />
 
 final boolean confirm = Dialog.isConfirmed("Are you sure you want to quit?", "Please do not quit yet!");
 System.out.println("Choice is..." + confirm);
@@ -104,7 +104,7 @@ where **title** is the title of the dialog box, **text** is the text to display,
 
 **Example:**
 
-[![Dialog8.png](/images/f/f8/Dialog8.png)](/File:Dialog8.png)
+<img width="300" height="198" alt="image" src="https://github.com/user-attachments/assets/d77f71cb-4f25-491a-a4d7-c64235c4e1c3" />
 
 final int choice = Dialog.radioChoice("You've got selection to make", "Go ahead", 1, "Yes", "No", "May be");
 System.out.println("Choice is..." + choice);
@@ -124,7 +124,7 @@ If no shell is specified, the dialog box will be an on-top window.
 
 **Example:**
 
-[![Dialog9.png](/images/1/1f/Dialog9.png)](/File:Dialog9.png)
+<img width="355" height="268" alt="image" src="https://github.com/user-attachments/assets/cd73972b-a880-4819-8425-8aea88740e87" />
 
 final int choice = Dialog.choice("What do you want to do with your game in\\nprogress?", "", 1, 
  new ChoiceItem("Exit and save my game", "Save your game in progress, then exit. " + "This will\\noverwrite any previously saved games."),
@@ -143,9 +143,9 @@ where **exception** is the exception to display.
 
 **Example:**
 
-[![Dialog10.png](/images/d/d3/Dialog10.png)](/File:Dialog10.png)
+<img width="602" height="338" alt="image" src="https://github.com/user-attachments/assets/7434a7a1-4946-48a3-a6e3-a6447ca5239c" />
 
-[![Dialog11.png](/images/6/66/Dialog11.png)](/File:Dialog11.png)
+<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/67dae97b-8b1f-4cdf-ac15-0abe32ab53f8" />
 
 try {
 	new BigDecimal("seven");
@@ -164,19 +164,19 @@ where **title** is the title of the dialog box, **text** is the text to display 
 
 **Example:**
 
-[![Dialog12.png](/images/e/eb/Dialog12.png)](/File:Dialog12.png)
+<img width="300" height="161" alt="image" src="https://github.com/user-attachments/assets/ecdf3b71-d28f-4b4e-aace-60b70038eb6a" />
 
 final String input = Dialog.ask("Enter you name", "or any other text if you prefer", "Laurent CARON");
 System.out.println("Choice is..." + input);
 
-### More complex stuffs
+### More complex stuff
 
 A dialog box is composed of 2 parts :
 
 *   A message area
 *   A footer area
 
-[![Dialog13.png](/images/e/ef/Dialog13.png)](/File:Dialog13.png)
+<img width="721" height="309" alt="image" src="https://github.com/user-attachments/assets/ef7fcec2-9d20-41ed-81bb-7efee915d62e" />
 
 **Message Area**
 
@@ -212,7 +212,7 @@ Once the message area and the footer area are built, use the method `show()` to 
 
 **Examples**
 
-[![Dialog14.png](/images/b/bb/Dialog14.png)](/File:Dialog14.png)
+<img width="400" height="150" alt="image" src="https://github.com/user-attachments/assets/63b291e0-0861-4768-a9c0-d5bd4542de8c" />
 
 final Dialog dialog = new Dialog();
 dialog.setTitle("Copying...");
@@ -224,7 +224,7 @@ dialog.getMessageArea().setTitle("Copying files") //
 "File Name : **photo.jpg**").//
 addProgressBar(0, 100, 0);
 
-[![Dialog15.png](/images/6/63/Dialog15.png)](/File:Dialog15.png)
+<img width="400" height="221" alt="image" src="https://github.com/user-attachments/assets/d66df72d-8cfc-46b5-86e0-439ddd6c14ce" />
 
 final Dialog dialog = new Dialog();
 dialog.setTitle("Security Warning");
@@ -241,7 +241,7 @@ dialog.getMessageArea().setTitle("The publisher cannot be verified.\\nDo you wan
 dialog.getFooterArea().addCheckBox("Always ask before opening this file", false).setButtonLabels("Run", "Cancel");
 dialog.show();
 
-[![Dialog16.png](/images/b/b7/Dialog16.png)](/File:Dialog16.png)
+<img width="548" height="184" alt="image" src="https://github.com/user-attachments/assets/86755440-d50a-4950-8b0c-0b46da324744" />
 
 final Dialog dialog = new Dialog();
 dialog.setTitle("Application Error");
