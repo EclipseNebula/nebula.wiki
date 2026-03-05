@@ -1,12 +1,16 @@
 ## Introduction
-
-<img width="602" height="338" alt="image" src="https://github.com/user-attachments/assets/bbad304a-038b-47aa-a6d0-db6a4dfdb092" />
-
-<img width="400" height="221" alt="image" src="https://github.com/user-attachments/assets/d588efb9-cec1-4768-abe2-2888a45b47a7" />
-
-<img width="355" height="268" alt="image" src="https://github.com/user-attachments/assets/60909335-59cf-4b6d-8b79-6146477dece9" />
-
 Aims to create a trivial Task Dialog API for SWT as described at [https://msdn.microsoft.com/en-us/library/dn742499.aspx](https://msdn.microsoft.com/en-us/library/dn742499.aspx).
+
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/bbad304a-038b-47aa-a6d0-db6a4dfdb092" />
+
+<br>
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/d588efb9-cec1-4768-abe2-2888a45b47a7" />
+
+<br>
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/60909335-59cf-4b6d-8b79-6146477dece9" />
+
 
 Inspired by the Oxbow Project ([https://github.com/eugener/oxbow](https://github.com/eugener/oxbow))
 
@@ -83,15 +87,19 @@ where **title** is the title of the dialog box, and **text** is the text to disp
 
 **Example:**
 
+```
+final boolean confirm = Dialog.isConfirmed("Are you sure you want to quit?", "Please do not quit yet!"); 
+```
+
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/f6b31da5-1cc6-4449-aa6d-577f311b04da" />
+
+```
+final boolean choice = Dialog.isConfirmed("Are you sure you want to quit?", "Please do not quit yet!", 10);
+```
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/3372727a-4c2d-44b5-92d2-03e7e054ff05" />
 
-final boolean confirm = Dialog.isConfirmed("Are you sure you want to quit?", "Please do not quit yet!");
-System.out.println("Choice is..." + confirm);
 
-final boolean choice = Dialog.isConfirmed("Are you sure you want to quit?", "Please do not quit yet!", 10);
-System.out.println("Choice is..." + choice);
 
 ### Ask for a choice (radio button)
 
@@ -104,10 +112,12 @@ where **title** is the title of the dialog box, **text** is the text to display,
 
 **Example:**
 
-<img width="300" height="198" alt="image" src="https://github.com/user-attachments/assets/d77f71cb-4f25-491a-a4d7-c64235c4e1c3" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/d77f71cb-4f25-491a-a4d7-c64235c4e1c3" />
 
+```
 final int choice = Dialog.radioChoice("You've got selection to make", "Go ahead", 1, "Yes", "No", "May be");
 System.out.println("Choice is..." + choice);
+```
 
 ### Ask for a choice (vista style)
 
@@ -126,12 +136,14 @@ If no shell is specified, the dialog box will be an on-top window.
 
 <img width="355" height="268" alt="image" src="https://github.com/user-attachments/assets/cd73972b-a880-4819-8425-8aea88740e87" />
 
+```
 final int choice = Dialog.choice("What do you want to do with your game in\\nprogress?", "", 1, 
  new ChoiceItem("Exit and save my game", "Save your game in progress, then exit. " + "This will\\noverwrite any previously saved games."),
  new ChoiceItem("Exit and don't save", "Exit without saving your game. " + "This is counted\\nas a loss in your statistics."), 
  new ChoiceItem("Don't exit", "Return to your game progress"));
 
 System.out.println("Choice is..." + choice);
+```
 
 ### Display an exception
 
@@ -147,11 +159,13 @@ where **exception** is the exception to display.
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/67dae97b-8b1f-4cdf-ac15-0abe32ab53f8" />
 
+```
 try {
 	new BigDecimal("seven");
 } catch (final Throwable ex) {
 	Dialog.showException(ex);
 }
+```
 
 ### Display input
 
@@ -166,8 +180,10 @@ where **title** is the title of the dialog box, **text** is the text to display 
 
 <img width="300" height="161" alt="image" src="https://github.com/user-attachments/assets/ecdf3b71-d28f-4b4e-aace-60b70038eb6a" />
 
+```
 final String input = Dialog.ask("Enter you name", "or any other text if you prefer", "Laurent CARON");
 System.out.println("Choice is..." + input);
+```
 
 ### More complex stuff
 
@@ -214,6 +230,7 @@ Once the message area and the footer area are built, use the method `show()` to 
 
 <img width="400" height="150" alt="image" src="https://github.com/user-attachments/assets/63b291e0-0861-4768-a9c0-d5bd4542de8c" />
 
+```
 final Dialog dialog = new Dialog();
 dialog.setTitle("Copying...");
 dialog.setMinimumWidth(400);
@@ -223,9 +240,11 @@ dialog.getMessageArea().setTitle("Copying files") //
 " + //
 "File Name : **photo.jpg**").//
 addProgressBar(0, 100, 0);
+```
 
 <img width="400" height="221" alt="image" src="https://github.com/user-attachments/assets/d66df72d-8cfc-46b5-86e0-439ddd6c14ce" />
 
+```
 final Dialog dialog = new Dialog();
 dialog.setTitle("Security Warning");
 dialog.setMinimumWidth(400);
@@ -240,9 +259,11 @@ dialog.getMessageArea().setTitle("The publisher cannot be verified.\\nDo you wan
 
 dialog.getFooterArea().addCheckBox("Always ask before opening this file", false).setButtonLabels("Run", "Cancel");
 dialog.show();
+```
 
 <img width="548" height="184" alt="image" src="https://github.com/user-attachments/assets/86755440-d50a-4950-8b0c-0b46da324744" />
 
+```
 final Dialog dialog = new Dialog();
 dialog.setTitle("Application Error");
 dialog.getMessageArea().setTitle("CRASH AND BURN !").//
@@ -253,6 +274,7 @@ dialog.getFooterArea().setExpanded(false).addCheckBox("Don't show me this error 
 dialog.getFooterArea().setFooterText("Your application crashed because a developer forgot to write a unit test").//
 setIcon(SWTGraphicUtil.createImage("org/mihalis/opal/OpalDialog/warning.png"));
 dialog.show();
+```
 
 ## i18n
 
@@ -274,4 +296,4 @@ More info about on Java i18n support can be found at [https://docs.oracle.com/ja
 
 An example called OpalDialogSnippet.java is available in the plugin org.eclipse.nebula.widgets.opal.dialog.snippets.
 
-An example is also available here : [OpalDialogSnippet.java](https://github.com/eclipse/nebula/blob/master/widgets/opal/dialog/org.eclipse.nebula.widgets.opal.dialog.snippets/src/org/eclipse/nebula/widgets/opal/dialog/snippets/OpalDialogSnippet.java)
+An example is also available here : [OpalDialogSnippet.java](https://github.com/eclipsenebula/blob/master/widgets/opal/dialog/org.eclipse.nebula.widgets.opal.dialog.snippets/src/org/eclipsenebula/widgets/opal/dialog/snippets/OpalDialogSnippet.java)
