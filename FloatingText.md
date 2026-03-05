@@ -2,7 +2,8 @@
 
 ## Introduction
 
-![alt](url.gif)
+![FloatingText](https://github.com/user-attachments/assets/b402dc8c-1962-47ea-acaa-31cdf52bc892)
+
 
 A floating text widget that combines a label an a text in a composite and floats the label above the text.
 
