@@ -46,4 +46,4 @@ text.setText(FontAwesome.code);
 
 These examples are also available here :
 
-* [FontAwesome Snippets](https://github.com/EclipseNebula/nebula/tree/master/widgets/fontawesome/org.eclipse.nebula.widgets.fontawesome.snippets)
+* [FontAwesome Snippets](https://github.com/EclipseNebula/nebula/tree/master/widgets/fontawesome/org.eclipse.nebula.widgets.fontawesome.snippets/src/org/eclipse/nebula/widgets/fontawesome)
