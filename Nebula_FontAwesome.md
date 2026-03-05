@@ -34,9 +34,11 @@ All widgets that have a `setFont()` and a `setText()` methods can use _FontAweso
   
 Here is an example with a `Label` :
 
+```java
 Label text = new Label(shell, SWT.NONE);
 text.setFont(FontAwesome.getFont(22));
 text.setText(FontAwesome.code);
+```
 
 # Examples
 
