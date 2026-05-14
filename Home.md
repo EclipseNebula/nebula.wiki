@@ -54,7 +54,7 @@ components.
 -   [Segmented Bar ](Nebula_SegmentedBar "wikilink")
 -   [StarRating ](Nebula_StarRating "wikilink")
 -   [Stepbar ](Nebula_Stepbar "wikilink")
--   [SwitchButton ](Nebula_SwitchButton "wikilink")
+-   [SwitchButton ](Nebula-Switch-Buttons "wikilink")
 -   [TextAssist](Nebula_TextAssist "wikilink")
 -   [Tiles](Nebula_Tiles "wikilink")
 -   [Timeline](Nebula_Timeline "wikilink")
