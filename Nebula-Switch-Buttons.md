@@ -1,6 +1,6 @@
 # Switch Buttons
 
-These widgets are a switch button and a tr-state switch button to pick one value — a different graphical representation of a checkbox button.
+These widgets are a switch button and a tr--state switch button to pick one value which are a different graphical representation of a checkbox button.
 
 ## Switch Button
 <img width="355" height="452" alt="image" src="https://github.com/user-attachments/assets/14c8622b-7531-4a7f-915b-635487e8572d" />
